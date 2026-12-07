@@ -1,0 +1,91 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: #0f172a;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+#root {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 100% !important;
+  min-height: 100vh;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  text-align: left;
+}
+.app {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+.navbar,
+.hero,
+.app-container {
+  width: 100% !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+.movie-container {
+  width: 90%;
+  max-width: 1400px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fill, minmax(240px, 1fr));
+  gap: 25px;
+}
+.message {
+  text-align: center;
+  color: white;
+  margin: 40px 0;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+button {
+  font-family: inherit;
+}
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+@media (max-width: 768px) {
+  .movie-container {
+    width: 92%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+}
+@media (max-width: 500px) {
+  .movie-container {
+    width: 92%;
+    grid-template-columns: 1fr;
+  }
+}

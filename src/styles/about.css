@@ -1,0 +1,136 @@
+
+.about-page {
+  min-height: 100vh;
+  background: #0f172a;
+  color: white;
+}
+.about-hero {
+  min-height: 320px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.7),
+      rgba(0, 0, 0, 0.7)
+    ),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1600");
+  background-size: cover;
+  background-position: center;
+}
+.about-hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+.about-hero-content p {
+  font-size: 20px;
+  color: #cbd5e1;
+}
+.about-section {
+  width: 90%;
+  max-width: 1200px;
+  margin: 50px auto;
+  display: grid;
+  grid-template-columns:
+    repeat(3, 1fr);
+  gap: 25px;
+}
+.about-card {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+}
+.about-card:hover {
+  transform: translateY(-5px);
+}
+.about-card h2 {
+  margin-bottom: 18px;
+  font-size: 22px;
+}
+.about-card p {
+  color: #cbd5e1;
+  line-height: 1.7;
+  font-size: 16px;
+}
+.about-card ul {
+  list-style: none;
+  padding: 0;
+}
+.about-card li {
+  color: #cbd5e1;
+
+  padding: 8px 0;
+  font-size: 16px;
+}
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tech-list span {
+  background: #334155;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #e2e8f0;
+}
+.mission {
+  width: 90%;
+  max-width: 900px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.mission h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.mission p {
+  color: #cbd5e1;
+  font-size: 17px;
+  line-height: 1.8;
+}
+.about-footer {
+  width: 100%;
+  padding: 25px;
+  text-align: center;
+  background: #1e293b;
+  color: #cbd5e1;
+  margin-top: 60px;
+}
+@media (max-width: 900px) {
+  .about-section {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .about-hero {
+    min-height: 280px;
+  }
+  .about-hero-content h1 {
+    font-size: 34px;
+  }
+  .about-hero-content p {
+    font-size: 16px;
+  }
+  .about-section {
+    width: 92%;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .about-card {
+    padding: 22px;
+  }
+  .mission {
+    width: 92%;
+  }
+  .mission h2 {
+    font-size: 25px;
+  }
+}
